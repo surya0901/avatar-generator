@@ -1,5 +1,7 @@
 # Avatar generator
 
+**[Live demo](https://surya0901.github.io/avatar-generator/)**
+
 Type a name and get an avatar. The same text always produces the same picture, so nothing needs to be uploaded or stored: a user's avatar can be regenerated from their name or email whenever it is needed.
 
 <img src="docs/face.png" alt="A generated face avatar with a row of avatars for similar names" width="640" />
