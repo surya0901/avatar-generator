@@ -1,0 +1,11 @@
+{
+  "name": "avatar-generator",
+  "version": "1.0.0",
+  "description": "Deterministic avatars from any text: the same name always draws the same picture",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}

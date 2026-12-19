@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Avatar generator</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 5 5'%3E%3Cpath d='M0 0h1v1H0zM4 0h1v1H4zM1 1h3v1H1zM2 2h1v2H2zM0 4h1v1H0zM4 4h1v1H4z' fill='%23256b47'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Avatar generator</h1>
+      <p class="lede">Type anything. The same text always makes the same picture, on any device.</p>
+
+      <div class="maker">
+        <div id="preview" class="preview" aria-live="polite"></div>
+
+        <form id="controls" class="controls" onsubmit="return false">
+          <label for="name">Name, email or any text</label>
+          <input id="name" maxlength="80" autocomplete="off" spellcheck="false" />
+
+          <fieldset>
+            <legend>Style</legend>
+            <div id="styles" class="segmented"></div>
+          </fieldset>
+
+          <label class="check"><input id="round" type="checkbox" /> Round</label>
+
+          <div class="actions">
+            <button type="button" id="svg">Download SVG</button>
+            <button type="button" id="png">Download PNG</button>
+            <button type="button" id="link" class="quiet">Copy link</button>
+          </div>
+        </form>
+      </div>
+
+      <h2>Nearby names look nothing alike</h2>
+      <div id="wall" class="wall"></div>
+    </main>
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>
